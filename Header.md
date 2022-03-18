@@ -1,4 +1,4 @@
- 
+ This section contains CSS details required for Header component.
 
 /* Rectangle 93 */ 
 
