@@ -7,10 +7,11 @@ Initial Draft will contain:
 1. User view of ongoing construction projects with their details and contact info for booking.
 2. User view of completed projects.
 3. Subscribe to the newsletter 
-4. About Us
-5. Contact Us
-6. Reviews
-7. Galleries
+4. Features
+5. About Us
+6. Contact Us
+7. Reviews
+8. Galleries
 
 
 
