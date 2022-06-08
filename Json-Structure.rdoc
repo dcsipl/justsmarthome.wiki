@@ -8,7 +8,7 @@
     {
       "name": "Deer Valley Estates",
       "type": "Community",
-      "status": "OnGoing",
+      "status": "OnGoing/Completed/ReadilyAvailable",
       "mainDescr": "Deer",
       "location": "img of google map to the community/house/apartment",
       "measurement": {
